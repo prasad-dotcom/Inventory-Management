@@ -1,0 +1,62 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+myenv/
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.staging
+
+# Database files (SQLite, logs)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Testing and coverage
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Node modules (if any frontend)
+node_modules/
+
+# Temporary files
+*.tmp
+*.bak
+
+# OneDrive sync files (if applicable)
+*.lock
+*.tmp
